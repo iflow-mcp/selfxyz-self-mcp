@@ -1,5 +1,5 @@
 [project]
-name = "self-mcp"
+name = "iflow-mcp_selfxyz-self-mcp"
 version = "0.0.1"
 description = "MCP server for Self protocol integration assistance"
 readme = "README.md"
@@ -23,7 +23,7 @@ Repository = "https://github.com/selfxyz/self-mcp"
 Issues = "https://github.com/selfxyz/self-mcp/issues"
 
 [project.scripts]
-self-mcp = "self_mcp.cli:main"
+iflow-mcp_selfxyz-self-mcp = "self_mcp.cli:main"
 
 [build-system]
 requires = ["hatchling"]
